@@ -1,0 +1,53 @@
+# Eclipse specific files
+.metadata/
+.recommenders/
+.settings/
+.classpath
+.project
+*.launch
+*.sublime-project
+*.sublime-workspace
+
+# Maven generated files
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Java compiled files and artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+
+# Log files
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+.#*
+
+# OS specific files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE specific files (other than Eclipse, if applicable)
+.idea/
+*.iml
+*.iws
+.vscode/
+
+# Maven Wrapper files (if used)
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+downloaded-data/*
